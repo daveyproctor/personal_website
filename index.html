@@ -873,7 +873,7 @@
                         <h2 id="publications-title" data-copy="publications.title">Publications</h2>
                     </div>
                     <p class="section-summary" data-copy="publications.summary">
-                        Academic and technical work spanning data quality for AI agents, semantic parsing, text-to-SQL, distributed algorithms, mathematical logic, and political language.
+                        Academic and technical work spanning data quality for AI agents, agentic AI in insurance, semantic parsing, text-to-SQL, distributed algorithms, mathematical logic, and political language.
                     </p>
                 </div>
                 <div class="card-grid publication-grid" data-publications-container></div>
@@ -999,7 +999,7 @@
                 publications: {
                     label: "Research",
                     title: "Publications",
-                    summary: "Academic and technical work spanning data quality for AI agents, semantic parsing, text-to-SQL, distributed algorithms, mathematical logic, and political language.",
+                    summary: "Academic and technical work spanning data quality for AI agents, agentic AI in insurance, semantic parsing, text-to-SQL, distributed algorithms, mathematical logic, and political language.",
                     read: "Open work",
                     items: [
                         {
@@ -1007,9 +1007,18 @@
                             title: "Regeln, die mitreisen: Datenqualität für Agenten",
                             description: "An experienced planner grows suspicious when a number looks wrong; an AI agent simply believes it. This German-language whitepaper, written for Ab Initio and published by TDWI, shows how to replace that silent human check with explicit rules: formulated once by the business, executed wherever data flows, with results an agent knows before it acts.",
                             image: "photos/tdwi_regeln_die_mitreisen_minimal.png",
-                            imagePosition: "left center",
+                            imageStyle: "object-position: left center",
                             alt: "TDWI Europe whitepaper page preview",
                             url: "https://www.tdwi.eu/wissen/whitepaper/regeln-die-mitreisen-datenqualitaet-fuer-agenten-einmal-fachlich-formuliert-ueberallgeprueft-und-dort-sichtbar-wo-entschieden-wird"
+                        },
+                        {
+                            label: "Agentic AI in insurance",
+                            title: "Agentic AI in der Versicherung: Beschleuniger oder Risikofaktor?",
+                            description: "Is agentic AI in insurance an accelerator or a risk factor? Jonas Piela interviewed Andreas Becks and me on this question in a German-language LinkedIn Live from the Digital Insurance Podcast in May 2026. The recording is available on LinkedIn.",
+                            image: "photos/digital_insurance_podcast_2026.png",
+                            imageStyle: "object-fit: contain; background: #292524",
+                            alt: "Digital Insurance Live Stream with Jonas Piela, opening screen with host and guests",
+                            url: "https://www.linkedin.com/events/7447165966960058368/?playerId=H34W7AHZriN8sKkP4HcbRg%3D%3D&playerPhase=recording"
                         },
                         {
                             label: "Semantic parsing",
@@ -1166,7 +1175,7 @@
                 publications: {
                     label: "Forschung",
                     title: "Veröffentlichungen",
-                    summary: "Akademische und technische Arbeiten zu Datenqualität für KI-Agenten, Semantic Parsing, Text-to-SQL, verteilten Algorithmen, mathematischer Logik und politischer Sprache.",
+                    summary: "Akademische und technische Arbeiten zu Datenqualität für KI-Agenten, Agentic AI in der Versicherung, Semantic Parsing, Text-to-SQL, verteilten Algorithmen, mathematischer Logik und politischer Sprache.",
                     read: "Arbeit öffnen",
                     items: [
                         {
@@ -1174,9 +1183,18 @@
                             title: "Regeln, die mitreisen: Datenqualität für Agenten",
                             description: "Ein erfahrener Disponent wird misstrauisch, wenn eine Zahl nicht passt; ein Agent glaubt ihr einfach. Dieses Whitepaper, für Ab Initio geschrieben und bei TDWI erschienen, zeigt, wie ausdrückliche Regeln diese stille Prüfung ersetzen: einmal vom Fachbereich formuliert, überall ausgeführt, wo Daten fließen, und mit einem Ergebnis, das der Agent kennt, bevor er handelt.",
                             image: "photos/tdwi_regeln_die_mitreisen_minimal.png",
-                            imagePosition: "left center",
+                            imageStyle: "object-position: left center",
                             alt: "Vorschau der Whitepaper-Seite von TDWI Europe",
                             url: "https://www.tdwi.eu/wissen/whitepaper/regeln-die-mitreisen-datenqualitaet-fuer-agenten-einmal-fachlich-formuliert-ueberallgeprueft-und-dort-sichtbar-wo-entschieden-wird"
+                        },
+                        {
+                            label: "Agentic AI in der Versicherung",
+                            title: "Agentic AI in der Versicherung: Beschleuniger oder Risikofaktor?",
+                            description: "Ist Agentic AI in der Versicherung ein Beschleuniger oder ein Risikofaktor? Darüber sprach Jonas Piela im Mai 2026 mit Andreas Becks und mir in einem LinkedIn Live des Digital Insurance Podcast. Die Aufzeichnung ist auf LinkedIn verfügbar.",
+                            image: "photos/digital_insurance_podcast_2026.png",
+                            imageStyle: "object-fit: contain; background: #292524",
+                            alt: "Digital Insurance Live Stream mit Jonas Piela, Startbild mit Gastgeber und Gästen",
+                            url: "https://www.linkedin.com/events/7447165966960058368/?playerId=H34W7AHZriN8sKkP4HcbRg%3D%3D&playerPhase=recording"
                         },
                         {
                             label: "Semantic Parsing",
@@ -1305,7 +1323,7 @@
             return `
                 <a class="content-card" href="${item.url}" target="_blank" rel="noopener noreferrer">
                     <figure>
-                        <img src="${item.image}" alt="${item.alt}"${item.imagePosition ? ` style="object-position: ${item.imagePosition}"` : ""} loading="lazy" decoding="async">
+                        <img src="${item.image}" alt="${item.alt}"${item.imageStyle ? ` style="${item.imageStyle}"` : ""} loading="lazy" decoding="async">
                     </figure>
                     <div class="card-body">
                         <p class="card-kicker">${item.label}</p>
