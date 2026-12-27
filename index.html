@@ -873,7 +873,7 @@
                         <h2 id="publications-title" data-copy="publications.title">Publications</h2>
                     </div>
                     <p class="section-summary" data-copy="publications.summary">
-                        Academic and technical work spanning semantic parsing, text-to-SQL, distributed algorithms, mathematical logic, and political language.
+                        Academic and technical work spanning data quality for AI agents, semantic parsing, text-to-SQL, distributed algorithms, mathematical logic, and political language.
                     </p>
                 </div>
                 <div class="card-grid publication-grid" data-publications-container></div>
@@ -999,9 +999,18 @@
                 publications: {
                     label: "Research",
                     title: "Publications",
-                    summary: "Academic and technical work spanning semantic parsing, text-to-SQL, distributed algorithms, mathematical logic, and political language.",
+                    summary: "Academic and technical work spanning data quality for AI agents, semantic parsing, text-to-SQL, distributed algorithms, mathematical logic, and political language.",
                     read: "Open work",
                     items: [
+                        {
+                            label: "Data quality for agents",
+                            title: "Regeln, die mitreisen: Datenqualität für Agenten",
+                            description: "An experienced planner grows suspicious when a number looks wrong; an AI agent simply believes it. This German-language whitepaper, written for Ab Initio and published by TDWI, shows how to replace that silent human check with explicit rules: formulated once by the business, executed wherever data flows, with results an agent knows before it acts.",
+                            image: "photos/tdwi_regeln_die_mitreisen_minimal.png",
+                            imagePosition: "left center",
+                            alt: "TDWI Europe whitepaper page preview",
+                            url: "https://www.tdwi.eu/wissen/whitepaper/regeln-die-mitreisen-datenqualitaet-fuer-agenten-einmal-fachlich-formuliert-ueberallgeprueft-und-dort-sichtbar-wo-entschieden-wird"
+                        },
                         {
                             label: "Semantic parsing",
                             title: "SParC: Cross-Domain Semantic Parsing in Context",
@@ -1157,9 +1166,18 @@
                 publications: {
                     label: "Forschung",
                     title: "Veröffentlichungen",
-                    summary: "Akademische und technische Arbeiten zu Semantic Parsing, Text-to-SQL, verteilten Algorithmen, mathematischer Logik und politischer Sprache.",
+                    summary: "Akademische und technische Arbeiten zu Datenqualität für KI-Agenten, Semantic Parsing, Text-to-SQL, verteilten Algorithmen, mathematischer Logik und politischer Sprache.",
                     read: "Arbeit öffnen",
                     items: [
+                        {
+                            label: "Datenqualität für Agenten",
+                            title: "Regeln, die mitreisen: Datenqualität für Agenten",
+                            description: "Ein erfahrener Disponent wird misstrauisch, wenn eine Zahl nicht passt; ein Agent glaubt ihr einfach. Dieses Whitepaper, für Ab Initio geschrieben und bei TDWI erschienen, zeigt, wie ausdrückliche Regeln diese stille Prüfung ersetzen: einmal vom Fachbereich formuliert, überall ausgeführt, wo Daten fließen, und mit einem Ergebnis, das der Agent kennt, bevor er handelt.",
+                            image: "photos/tdwi_regeln_die_mitreisen_minimal.png",
+                            imagePosition: "left center",
+                            alt: "Vorschau der Whitepaper-Seite von TDWI Europe",
+                            url: "https://www.tdwi.eu/wissen/whitepaper/regeln-die-mitreisen-datenqualitaet-fuer-agenten-einmal-fachlich-formuliert-ueberallgeprueft-und-dort-sichtbar-wo-entschieden-wird"
+                        },
                         {
                             label: "Semantic Parsing",
                             title: "SParC: Cross-Domain Semantic Parsing in Context",
@@ -1287,7 +1305,7 @@
             return `
                 <a class="content-card" href="${item.url}" target="_blank" rel="noopener noreferrer">
                     <figure>
-                        <img src="${item.image}" alt="${item.alt}" loading="lazy" decoding="async">
+                        <img src="${item.image}" alt="${item.alt}"${item.imagePosition ? ` style="object-position: ${item.imagePosition}"` : ""} loading="lazy" decoding="async">
                     </figure>
                     <div class="card-body">
                         <p class="card-kicker">${item.label}</p>
